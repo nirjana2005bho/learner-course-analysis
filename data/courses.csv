@@ -1,0 +1,38 @@
+CourseID,CourseName,CourseCategory,CourseType,CourseLevel
+C0001,Python Programming for Beginners,Technology,Interactive Coding,Beginner
+C0002,Advanced Machine Learning with Python,Technology,Interactive Coding,Advanced
+C0003,Introduction to SQL & Databases,Technology,Interactive Coding,Beginner
+C0004,Full-Stack Web Development (React & Node),Technology,Interactive Coding,Intermediate
+C0005,Cloud Architecture on AWS,Technology,Video Lectures,Intermediate
+C0006,Cybersecurity Fundamentals,Technology,Video Lectures,Beginner
+C0007,Data Visualization with Tableau,Technology,Video Lectures,Beginner
+C0008,Deep Learning and Neural Networks,Technology,Interactive Coding,Advanced
+C0009,Mobile App Development with Flutter,Technology,Video Lectures,Intermediate
+C0010,DevOps and CI/CD Pipelines,Technology,Reading Material,Intermediate
+C0011,Project Management Professional (PMP),Business,Video Lectures,Intermediate
+C0012,Digital Marketing Mastery,Business,Video Lectures,Beginner
+C0013,Financial Modeling & Valuation,Business,Reading Material,Advanced
+C0014,Data-Driven Product Management,Business,Video Lectures,Intermediate
+C0015,Introduction to Microeconomics,Business,Reading Material,Beginner
+C0016,Business Strategy & Negotiation,Business,Live Webinars,Advanced
+C0017,Agile & Scrum Methodologies,Business,Live Webinars,Beginner
+C0018,Entrepreneurship 101: Launching a Startup,Business,Video Lectures,Beginner
+C0019,Corporate Finance Fundamentals,Business,Video Lectures,Intermediate
+C0020,Graphic Design Essentials,Creative Arts,Video Lectures,Beginner
+C0021,Digital Painting & Illustration,Creative Arts,Video Lectures,Intermediate
+C0022,Screenwriting: Write Your First Script,Creative Arts,Reading Material,Beginner
+C0023,Introduction to Photography,Creative Arts,Video Lectures,Beginner
+C0024,Advanced Video Editing in Premiere Pro,Creative Arts,Video Lectures,Advanced
+C0025,UI/UX Design & Prototyping in Figma,Creative Arts,Interactive Coding,Intermediate
+C0026,Creative Writing Masterclass,Creative Arts,Reading Material,Intermediate
+C0027,Music Production with Ableton Live,Creative Arts,Video Lectures,Intermediate
+C0028,Nutrition & Meal Planning Basics,Health & Fitness,Reading Material,Beginner
+C0029,Yoga and Pilates for Daily Wellness,Health & Fitness,Video Lectures,Beginner
+C0030,Strength Training & Exercise Science,Health & Fitness,Video Lectures,Intermediate
+C0031,Mental Health & Mindfulness,Health & Fitness,Live Webinars,Beginner
+C0032,Sports Nutrition & Performance,Health & Fitness,Reading Material,Intermediate
+C0033,Public Speaking & Presentation Mastery,Personal Development,Live Webinars,Intermediate
+C0034,High-Performance Productivity Habits,Personal Development,Reading Material,Beginner
+C0035,Emotional Intelligence at Work,Personal Development,Live Webinars,Intermediate
+C0036,Negotiation Skills for Professionals,Personal Development,Video Lectures,Intermediate
+C0037,Time Management Strategies,Personal Development,Reading Material,Beginner
