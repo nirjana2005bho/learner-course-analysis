@@ -1675,7 +1675,7 @@ st.markdown("""
 ">
     <p style="color: #94A3B8; font-size: 0.95rem; margin: 0; font-family: 'Outfit', sans-serif;">
         Made by 
-        <a class="footer-link" href="https://github.com/nirjanabhowmik24-beep" target="_blank">
+        <a class="footer-link" href="https://github.com/nirjana2005bho" target="_blank">
             Nirjana
         </a> 😊
     </p>
